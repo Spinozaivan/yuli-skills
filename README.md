@@ -6,7 +6,7 @@
 
 ## 这是什么
 
-这里放的是 25 个我自己写的 skill，按「能不能主张著作权」筛过一遍：
+这里放的是 26 个我自己写的 skill，按「能不能主张著作权」筛过一遍：
 
 | 范围 | 收录 | 说明 |
 |---|---|---|
@@ -18,17 +18,18 @@
 
 | 状态 | 说明 |
 |---|---|
-| ✅ 已上线 | `ai-mirror`、`a-share-market-dashboard`，文件完整可直接用 |
+| ✅ 已上线 | `ai-mirror`、`a-share-market-dashboard`、`growth-skill-curator`，文件完整可直接用 |
 | 🚧 待补全 | 其余 23 个的正文与引用层，单次 API 提交有体积上限，用附带的 `push-all.sh` 一次推完 |
-| ⚠️ 暂缓 | `life-designer` 源文件停在第一章 1.5 节，正文未写完，不发残缺版本 |
+| ⚠️ 暂缓 | `life-designer` 源文件停在第一章 1.5 节，缺现状盘点、奥德赛计划、蓝图模板，已移入 `01-cognition-thinking/_draft-life-designer/`，不发残缺版本 |
 
 ## 认知 · 思维 · 人生 · Cognition & Thinking
 
 | Skill | 一句话 |
 |---|---|
 | [`ai-mirror`](01-cognition-thinking/ai-mirror/SKILL.md) | 反向提问自查：不问如何成功，问如何注定失败；四维失败清单 → 单点阻断 |
+| [`growth-skill-curator`](01-cognition-thinking/growth-skill-curator/SKILL.md) | 成长技能选品师：五维评分口径 + 去滤镜三问 + 署名规范，产出「最值得安装的 N 个成长 skill」榜单（含 `examples/2027-growth-skills.md` 完整示范） |
 | `zhe-question-bank` | 提问库：领域问题地图、六类提问、追问链与思维逻辑画像 |
-| `life-designer` | 斯坦福人生设计师：分离重力问题、三个奥德赛版本、原型验证（待补全） |
+| `life-designer`（暂缓） | 斯坦福人生设计师：分离重力问题、三个奥德赛版本、原型验证（源文件停在 1.5 节，待补全） |
 
 ## 玄门 · 命理 · 复盘 · Xuanmen & Cycle Reading
 
@@ -101,6 +102,7 @@ git clone https://github.com/Spinozaivan/yuli-skills.git ~/.claude/skills/yuli
 - `english-lens` 缺 `build.py` / `serve.sh` / `vocab.json` 等运行文件，克隆后需补数据层
 - `xuanmen-keys-kb` 缺站点 `index.html` 与构建脚本，目前是流程文档
 - `wenzhang-write-skill` 引用的 `writing-methods.md` 未随包
+- `life-designer` 为残稿，正文停在 1.5 节，未计入上线数量
 - 所有含真实姓名、账号、本机路径的内容已替换为 `<local-path>` / `<email>` 等占位符
 
 ## 许可
